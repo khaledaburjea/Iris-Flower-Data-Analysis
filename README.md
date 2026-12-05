@@ -52,7 +52,7 @@ Open `Iris_Analysis.ipynb` and run all cells. The notebook uses the included CSV
 
 - [Analysis notebook](Iris_Analysis.ipynb)
 - [Dataset](iris.csv)
-- [Course report](docs/Final_Report.pdf)
+- [Course report](docs/Iris_Flower_Research_Report.pdf)
 - [Presentation](docs/Presentation.pptx)
 - [Original infographic](images/Infographic.png) (150 refers to the original dataset)
 
